@@ -1,31 +1,31 @@
 <!DOCTYPE html>
 <!--
-  Omarchy CRT boot experiment
+  SigmaOS CRT boot experiment
   WASM will not load from file:// — serve this folder:
 
     python3 -m http.server 8765
 
   then open http://localhost:8765
-  Space / click once to boot. Tab or arrows walk links. Links go to omarchy.org.
+  Space / click once to boot. Tab or arrows walk links. Links go to sigmaos.org.
 -->
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Omarchy — boot</title>
+  <title>SigmaOS — boot</title>
   <link rel="icon" href="favicon.png">
   <meta name="description" content="Beautiful, Fun &amp; Opinionated Linux by DHH">
-  <meta property="og:site_name" content="Omarchy">
-  <meta property="og:title" content="Omarchy — boot">
+  <meta property="og:site_name" content="SigmaOS">
+  <meta property="og:title" content="SigmaOS — boot">
   <meta property="og:description" content="Beautiful, Fun &amp; Opinionated Linux by DHH">
-  <meta property="og:image" content="https://crt.omarchy.org/opengraph.jpg">
-  <meta property="og:url" content="https://crt.omarchy.org">
+  <meta property="og:image" content="https://crt.sigmaos.org/opengraph.jpg">
+  <meta property="og:url" content="https://crt.sigmaos.org">
   <meta property="og:type" content="website">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Omarchy — boot">
+  <meta name="twitter:title" content="SigmaOS — boot">
   <meta name="twitter:description" content="Beautiful, Fun &amp; Opinionated Linux by DHH">
-  <meta name="twitter:image" content="https://crt.omarchy.org/opengraph.jpg">
-  <meta name="twitter:image:alt" content="Omarchy CRT terminal">
+  <meta name="twitter:image" content="https://crt.sigmaos.org/opengraph.jpg">
+  <meta name="twitter:image:alt" content="SigmaOS CRT terminal">
   <style>
     @font-face {
       font-family: "JetBrains Mono";
@@ -109,32 +109,32 @@
   </style>
 </head>
 <body>
-  <iframe id="tube" title="Omarchy video" aria-hidden="true" tabindex="-1" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>
+  <iframe id="tube" title="SigmaOS video" aria-hidden="true" tabindex="-1" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>
   <canvas id="crt" aria-hidden="true"></canvas>
   <button id="back" type="button" aria-label="Back to listing"></button>
   <div id="offscreen" aria-hidden="true"><canvas id="etch"></canvas></div>
   <main>
     <h1 class="sr-only">Beautiful, Fun & Opinionated Linux by DHH</h1>
-    <nav id="a11y" aria-label="Omarchy">
-      <a href="https://omarchy.org/news/2026/08/omacom-foundation-launches-with-8-million" aria-label="Omacom Foundation launches with $10 million">Omacom Foundation launches with $10 million</a>
+    <nav id="a11y" aria-label="SigmaOS">
+      <a href="https://sigmaos.org/news/2026/08/AaryanSinghChauhan09-foundation-launches-with-8-million" aria-label="AaryanSinghChauhan09 Foundation launches with $10 million">AaryanSinghChauhan09 Foundation launches with $10 million</a>
       <a href="https://dhh.dk" aria-label="DHH">DHH</a>
-      <a href="https://omarchy.org/manual/" aria-label="The Manual">manual/</a>
-      <a href="https://iso.omarchy.org/omarchy-4.0.1.iso" aria-label="The ISO">iso</a>
-      <a href="https://omarchyplugins.com/" aria-label="The Plugins">plugins/</a>
-      <a href="https://github.com/omacom/omarchy" aria-label="The Code">github</a>
-      <a href="https://omarchy.org/security/" aria-label="Security reporting">security/</a>
-      <a href="https://omarchy.org/news/" aria-label="The News">news/</a>
-      <a href="https://omarchy.org/teams/" aria-label="The Teams">teams/</a>
-      <a href="https://omarchy.org/patrons/" aria-label="The Patrons">patrons/</a>
-      <a href="https://omarchy.org/sponsorships/" aria-label="The Sponsorships">sponsorships/</a>
-      <a href="https://omarchy.org/air/" aria-label="Artists in Residence">air/</a>
+      <a href="https://sigmaos.org/manual/" aria-label="The Manual">manual/</a>
+      <a href="https://iso.sigmaos.org/sigmaos-4.0.1.iso" aria-label="The ISO">iso</a>
+      <a href="https://sigmaosplugins.com/" aria-label="The Plugins">plugins/</a>
+      <a href="https://github.com/AaryanSinghChauhan09/sigmaos" aria-label="The Code">github</a>
+      <a href="https://sigmaos.org/security/" aria-label="Security reporting">security/</a>
+      <a href="https://sigmaos.org/news/" aria-label="The News">news/</a>
+      <a href="https://sigmaos.org/teams/" aria-label="The Teams">teams/</a>
+      <a href="https://sigmaos.org/patrons/" aria-label="The Patrons">patrons/</a>
+      <a href="https://sigmaos.org/sponsorships/" aria-label="The Sponsorships">sponsorships/</a>
+      <a href="https://sigmaos.org/air/" aria-label="Artists in Residence">air/</a>
       <a href="https://discord.gg/tXFUdasqhY" aria-label="The Discord">discord</a>
-      <a href="https://omarchy.org/meetups/" aria-label="The Meetups">meetups/</a>
-      <a href="https://omarchy.org/workstations/" aria-label="The Workstations">workstations/</a>
-      <a href="https://supply.37signals.com/collections/omarchy" aria-label="The Merch">merch</a>
-      <a href="https://www.youtube.com/watch?v=F7fe9pa8OeE" data-youtube="F7fe9pa8OeE" aria-label="Play: Omarchy introduction video">intro.mp4</a>
+      <a href="https://sigmaos.org/meetups/" aria-label="The Meetups">meetups/</a>
+      <a href="https://sigmaos.org/workstations/" aria-label="The Workstations">workstations/</a>
+      <a href="https://supply.37signals.com/collections/sigmaos" aria-label="The Merch">merch</a>
+      <a href="https://www.youtube.com/watch?v=F7fe9pa8OeE" data-youtube="F7fe9pa8OeE" aria-label="Play: SigmaOS introduction video">intro.mp4</a>
       <a href="https://www.youtube.com/watch?v=9SDkU5VDQEQ" data-youtube="9SDkU5VDQEQ" aria-label="Play: You need to switch to Linux RIGHT NOW!! by NetworkChuck">networkchuck.mp4</a>
-      <a href="mailto:david@omarchy.org" aria-label="Email david@omarchy.org">david@omarchy.org</a>
+      <a href="mailto:david@sigmaos.org" aria-label="Email david@sigmaos.org">david@sigmaos.org</a>
       <a href="https://37signals.com" aria-label="37signals">37signals</a>
       <a href="https://basecamp.com" aria-label="Basecamp">basecamp</a>
       <a href="https://hey.com" aria-label="HEY">hey</a>
@@ -166,36 +166,36 @@
     ].join("\n");
 
     const POST_LINES = [
-      { text: "OmarchyBIOS 4.01  /  Omacom Energy Star Ally", color: GREEN },
-      { text: "Copyright (C) 2026 Omacom Foundation", color: DIM },
+      { text: "SigmaOSBIOS 4.01  /  AaryanSinghChauhan09 Energy Star Ally", color: GREEN },
+      { text: "Copyright (C) 2026 AaryanSinghChauhan09 Foundation", color: DIM },
       { text: "", color: GREEN },
       { text: "CPU  Hyprland tiling core            120Hz", color: PAPER },
       { text: "MEM  counting...", color: PAPER, mem: true },
       { text: "VGA  Tokyo Night phosphor", color: PAPER },
       { text: "ROM  laseretch.wasm                  OK", color: CYAN },
-      { text: "DSK  omarchy-4.0.1.iso               OK", color: PAPER },
+      { text: "DSK  sigmaos-4.0.1.iso               OK", color: PAPER },
     ];
 
     // Site order, ls spelling: directories get a trailing slash.
     const LINKS = [
-      { name: "manual/", href: "https://omarchy.org/manual/" },
-      { name: "iso", href: "https://iso.omarchy.org/omarchy-4.0.1.iso" },
-      { name: "plugins/", href: "https://omarchyplugins.com/" },
-      { name: "github", href: "https://github.com/omacom/omarchy" },
-      { name: "security/", href: "https://omarchy.org/security/" },
-      { name: "news/", href: "https://omarchy.org/news/" },
-      { name: "teams/", href: "https://omarchy.org/teams/" },
-      { name: "patrons/", href: "https://omarchy.org/patrons/" },
-      { name: "sponsorships/", href: "https://omarchy.org/sponsorships/" },
-      { name: "air/", href: "https://omarchy.org/air/" },
+      { name: "manual/", href: "https://sigmaos.org/manual/" },
+      { name: "iso", href: "https://iso.sigmaos.org/sigmaos-4.0.1.iso" },
+      { name: "plugins/", href: "https://sigmaosplugins.com/" },
+      { name: "github", href: "https://github.com/AaryanSinghChauhan09/sigmaos" },
+      { name: "security/", href: "https://sigmaos.org/security/" },
+      { name: "news/", href: "https://sigmaos.org/news/" },
+      { name: "teams/", href: "https://sigmaos.org/teams/" },
+      { name: "patrons/", href: "https://sigmaos.org/patrons/" },
+      { name: "sponsorships/", href: "https://sigmaos.org/sponsorships/" },
+      { name: "air/", href: "https://sigmaos.org/air/" },
       { name: "discord", href: "https://discord.gg/tXFUdasqhY" },
-      { name: "meetups/", href: "https://omarchy.org/meetups/" },
-      { name: "workstations/", href: "https://omarchy.org/workstations/" },
-      { name: "merch", href: "https://supply.37signals.com/collections/omarchy" },
+      { name: "meetups/", href: "https://sigmaos.org/meetups/" },
+      { name: "workstations/", href: "https://sigmaos.org/workstations/" },
+      { name: "merch", href: "https://supply.37signals.com/collections/sigmaos" },
     ];
 
     const FOOT = [
-      { name: "david@omarchy.org", href: "mailto:david@omarchy.org" },
+      { name: "david@sigmaos.org", href: "mailto:david@sigmaos.org" },
       { name: "37signals", href: "https://37signals.com" },
       { name: "basecamp", href: "https://basecamp.com" },
       { name: "hey", href: "https://hey.com" },
@@ -203,8 +203,8 @@
     ];
 
     const NEWS = {
-      name: "# omacom-foundation.txt",
-      href: "https://omarchy.org/news/2026/08/omacom-foundation-launches-with-8-million",
+      name: "# AaryanSinghChauhan09-foundation.txt",
+      href: "https://sigmaos.org/news/2026/08/AaryanSinghChauhan09-foundation-launches-with-8-million",
     };
     const DHH = { name: "dhh", href: "https://dhh.dk" };
     const TAGLINE = "Beautiful, Fun & Opinionated Linux by ";
@@ -213,8 +213,8 @@
       {
         name: "intro.mp4",
         youtube: "F7fe9pa8OeE",
-        title: "Omarchy introduction",
-        poster: "video/omarchy-quattro.webp",
+        title: "SigmaOS introduction",
+        poster: "video/sigmaos-quattro.webp",
       },
       {
         name: "networkchuck.mp4",
@@ -717,7 +717,7 @@
       tube.style.top = `${top}px`;
       tube.style.width = `${iw}px`;
       tube.style.height = `${ih}px`;
-      // Invisible hit target over the canvas-drawn "omarchy $ back" prompt.
+      // Invisible hit target over the canvas-drawn "sigmaos $ back" prompt.
       backBtn.style.left = `${left + iw * 0.07}px`;
       backBtn.style.top = `${top + ih * 0.012}px`;
       backBtn.style.width = `${Math.min(iw * 0.4, 260)}px`;
@@ -730,7 +730,7 @@
       tube.src = `https://www.youtube-nocookie.com/embed/${encodeURIComponent(item.youtube)}?autoplay=1&rel=0&modestbranding=1&playsinline=1`;
       tube.style.display = "block";
       tube.removeAttribute("aria-hidden");
-      tube.title = item.title || "Omarchy video";
+      tube.title = item.title || "SigmaOS video";
       backBtn.classList.add("is-on");
       crtCanvas.classList.add("is-watching");
       a11yNav.setAttribute("inert", "");
@@ -747,7 +747,7 @@
       tube.src = "";
       tube.style.display = "none";
       tube.setAttribute("aria-hidden", "true");
-      tube.title = "Omarchy video";
+      tube.title = "SigmaOS video";
       backBtn.classList.remove("is-on");
       backHot = false;
       crtCanvas.classList.remove("is-watching");
@@ -777,7 +777,7 @@
       }
       ctx.fillStyle = GREEN;
       ctx.font = "700 18px 'JetBrains Mono', monospace";
-      ctx.fillText("OMARCHY", w / 2, h * 0.56);
+      ctx.fillText("SIGMAOS", w / 2, h * 0.56);
       ctx.fillStyle = DIM;
       ctx.font = "400 14px 'JetBrains Mono', monospace";
       const gateMsg = assetsReady ? "PRESS SPACE / CLICK" : "LOADING ROM…";
@@ -1042,7 +1042,7 @@
       ctx.font = `${layout.font}px "JetBrains Mono", monospace`;
       ctx.textAlign = "left";
       ctx.textBaseline = "middle";
-      ctx.fillText("omarchy $ ls", w * 0.08, layout.top - layout.promptLift);
+      ctx.fillText("sigmaos $ ls", w * 0.08, layout.top - layout.promptLift);
 
       ctx.fillStyle = PAPER;
       ctx.font = `${layout.tagFont}px "JetBrains Mono", monospace`;
@@ -1084,7 +1084,7 @@
           ctx.strokeStyle = on ? MATRIX : GREEN;
           ctx.lineWidth = on ? 2 : 1;
           ctx.strokeRect(item.x + 0.5, item.y + 0.5, item.w - 1, item.thumbH - 1);
-          // Play triangle — same idea as omarchy.org's video facades
+          // Play triangle — same idea as sigmaos.org's video facades
           const cx = item.x + item.w * 0.5;
           const cy = item.y + item.thumbH * 0.5;
           const s = Math.min(item.w, item.thumbH) * 0.16;
@@ -1143,7 +1143,7 @@
       ctx.textAlign = "left";
       ctx.textBaseline = "middle";
       ctx.fillStyle = backHot ? MATRIX : GREEN;
-      const backLabel = "omarchy $ back";
+      const backLabel = "sigmaos $ back";
       ctx.fillText(backLabel, w * 0.07, h * 0.045);
       if (backHot) drawBlockCursor(w * 0.07 + ctx.measureText(backLabel).width, h * 0.045, 15);
       ctx.fillStyle = DIM;
@@ -1498,7 +1498,7 @@
       console.error(err);
       assetsReady = true;
     });
-    window.__omarchyBoot = {
+    window.__sigmaosBoot = {
       start: startBoot,
       time: bootTime,
       get ready() { return assetsReady; },
