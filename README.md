@@ -1,6 +1,6 @@
 # SigmaOS site-crt
 
-> Forked from AaryanSinghChauhan09/SigmaOS-site-crt (MIT). See `SIGMAOS_FORK.md`.
+> SigmaOS component`SIGMAOS_FORK.md`.
 
 A CRT boot experiment, live at [crt.sigmaos.org](https://crt.sigmaos.org).
 An old green-phosphor monitor powers on, runs POST, laser-etches the SigmaOS
