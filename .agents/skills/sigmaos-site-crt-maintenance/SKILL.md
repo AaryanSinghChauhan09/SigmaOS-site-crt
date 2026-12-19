@@ -1,6 +1,6 @@
 ---
 name: sigmaos-site-crt-maintenance
-description: Maintain SigmaOS-site-crt (sigmaos): Maintain SigmaOS-site-crt implementation, tests, security, and SigmaOS fleet parity.
+description: "Maintain SigmaOS-site-crt (sigmaos): Maintain SigmaOS-site-crt implementation, tests, security, and SigmaOS fleet parity."
 ---
 
 # SigmaOS-site-crt Maintenance & Parity Skill
