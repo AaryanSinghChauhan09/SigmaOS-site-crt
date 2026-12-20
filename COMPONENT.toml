@@ -1,5 +1,6 @@
 [component]
 name = "site-crt"
+description = "Static website source for crt.omarchy.org — the SigmaOS web presence"
 id = "sigmaos-site-crt"
 kind = "component"
 license = "GPL-3.0-or-later"
