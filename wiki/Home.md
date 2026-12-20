@@ -1,6 +1,6 @@
 # SigmaOS-site-crt
 
-SigmaOS -site-crt component.
+Static website source for crt.omarchy.org — the SigmaOS web presence.
 
 ## Overview
 
