@@ -11,8 +11,8 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Implementation:** 1 shell script(s), ~79 LOC
 - **Language:** shell · **Maturity:** unknown
 - **Tests:** no `tests/` dir · **CI workflows:** 1
-- **Last commit:** fix: point site at crt.sigmaos.org, not upstream crt.omarchy.org (2026-12-21)
-- **Working tree:** 1 uncommitted change(s)
+- **Last commit:** docs(skill): fill maintenance status fields from STATUS.md (2026-12-21)
+- **Working tree:** clean
 
 ## Connection status
 
