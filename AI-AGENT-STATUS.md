@@ -8,11 +8,11 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-site-crt
 - **Description:** Static website source for crt.sigmaos.org — the SigmaOS web presence
-- **Implementation:** No source files detected (meta/docs only)
+- **Implementation:** 1 shell script(s), ~79 LOC
 - **Language:** shell · **Maturity:** unknown
 - **Tests:** no `tests/` dir · **CI workflows:** 1
-- **Last commit:** docs: fix build/test gates in wiki staging and agent rules (2026-12-21)
-- **Working tree:** clean
+- **Last commit:** fix: point site at crt.sigmaos.org, not upstream crt.omarchy.org (2026-12-21)
+- **Working tree:** 1 uncommitted change(s)
 
 ## Connection status
 
