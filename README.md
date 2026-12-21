@@ -1,6 +1,6 @@
 # SigmaOS-site-crt
 
-- **Description:** Static website source for crt.omarchy.org — the SigmaOS web presence
+- **Description:** Static website source for crt.sigmaos.org — the SigmaOS web presence
 - **Kind:** component
 - **Language:** Shell · **Maturity:** unknown
 - **Implementation:** No source files detected yet (meta/docs scaffold)

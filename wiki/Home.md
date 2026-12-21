@@ -1,6 +1,6 @@
 # SigmaOS-site-crt
 
-Static website source for crt.omarchy.org — the SigmaOS web presence.
+Static website source for crt.sigmaos.org — the SigmaOS web presence.
 
 ## Overview
 

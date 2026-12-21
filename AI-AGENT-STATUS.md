@@ -7,7 +7,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-site-crt
-- **Description:** Static website source for crt.omarchy.org — the SigmaOS web presence
+- **Description:** Static website source for crt.sigmaos.org — the SigmaOS web presence
 - **Implementation:** No source files detected (meta/docs only)
 - **Language:** shell · **Maturity:** unknown
 - **Tests:** no `tests/` dir · **CI workflows:** 1
