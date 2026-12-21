@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** SigmaOS -site-crt component
+- **Description:** Static website source for crt.sigmaos.org — the SigmaOS web presence
 - **Working State:** **Implemented (Tests Missing/Unverified)**
 - **Component Metadata:** Name `site-crt` · Version `0.1.0` · Kind `component` · Category `sigmaos`
 - **Declared Maturity:** `Unspecified` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
