@@ -1,6 +1,6 @@
 # SigmaOS-site-crt Component Wiki
 
-SigmaOS SigmaOS-site-crt component
+Static website source for crt.sigmaos.org — the SigmaOS web presence
 
 ## Overview
 
