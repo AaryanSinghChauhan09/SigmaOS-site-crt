@@ -4,7 +4,7 @@ Static website source for crt.sigmaos.org — the SigmaOS web presence.
 
 ## Overview
 
-`SigmaOS-site-crt` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-site-crt` — Static website source for crt.sigmaos.org — the SigmaOS web presence. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
