@@ -6,7 +6,7 @@ Static website source for crt.sigmaos.org — the SigmaOS web presence
 
 SigmaOS-site-crt is a SigmaOS component. **Kind:** component · **Category:** sigmaos
 
-**Provides:** (none declared)
+**Provides:** `sigmaos-site-crt`
 
 **Depends on:** (none)
 
