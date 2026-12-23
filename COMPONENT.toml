@@ -1,5 +1,5 @@
 [component]
-name = "site-crt"
+name = "SigmaOS-site-crt"
 description = "Static website source for crt.sigmaos.org — the SigmaOS web presence"
 id = "sigmaos-site-crt"
 kind = "component"
